@@ -1,0 +1,2 @@
+province,Val_MAE,Val_MSE,Val_RMSE,Test_MAE,Test_MSE,Test_RMSE,Best_Val_Loss
+Dak Lak,0.0,0.0,0.0,0.0,0.0,0.0,5.955325029412725e-10

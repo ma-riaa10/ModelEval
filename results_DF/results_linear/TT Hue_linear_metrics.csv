@@ -1,0 +1,2 @@
+province,MAE_val,MSE_val,RMSE_val,MAE_test,MSE_test,RMSE_test,Best_Val_Loss
+TT Hue,0.0,0.0,0.0,0.0,0.0,0.0,7.630873951711692e-05
