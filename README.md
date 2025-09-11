@@ -8,6 +8,6 @@ Key Features:
 
 1.Spatio-Temporal Analysis: Evaluates model performance across 55 provinces to uncover regional heterogeneity.
 
-2.Comprehensive Benchmarking: Compares 7 models: Linear, RLinear, MLP, LSTM, Transformer, SCINet, and PatchTST.
+2.Comprehensive Benchmarking: Compares 7 models - Linear, RLinear, MLP, LSTM, Transformer, SCINet, and PatchTST.
 
 3.Robust Preprocessing: Implements a custom, time-aware imputation strategy to handle missing data.
